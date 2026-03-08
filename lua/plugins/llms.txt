@@ -1,0 +1,25 @@
+# Project Name: [e.g., BankingAgent Backend]
+
+> High-level summary of the project. (e.g., A NestJS-based banking system focusing on secure JWT rotation and transaction integrity).
+
+## Technical Stack
+- **Backend:** NestJS, TypeScript, TypeORM
+- **Database:** PostgreSQL (or your choice)
+- **Validation:** Zod
+- **Auth:** JWT with Refresh Token rotation logic
+- **Env:** Linux (MX Linux/Fedora), Neovim, tmux
+
+## Project Map
+- [src/auth/](./src/auth/): Contains the core security logic and token strategies.
+- [src/transactions/](./src/transactions/): Business logic for ledger entries.
+- [src/entities/](./src/entities/): TypeORM models defining the DB schema.
+- [docs/architecture.md](./docs/architecture.md): Detailed logic flow for senior developers.
+
+## Development Guidelines
+- Use **Guidance Over Solutions**: When explaining code, prioritize logic breakdown over raw copy-paste snippets.
+- Use **latest versions** for all npm/Go packages.
+- Follow the **Hexagonal Architecture** pattern used in this repo.
+
+## Optional
+- [tests/](./tests/): End-to-end testing suites.
+- [scripts/](./scripts/): CLI tools for database migrations.
